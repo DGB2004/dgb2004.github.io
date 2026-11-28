@@ -29,4 +29,20 @@
       }, { rootMargin: "0px 0px -20% 0px" }).observe(form);
     }
   }
+
+  // Tally form embeds: Tally's script sizes each form to fit; if it fails to load, show the forms at their fixed height.
+  var tallyForms = document.querySelectorAll("iframe[data-tally-src]");
+  if (tallyForms.length) {
+    var showForms = function () {
+      if (typeof Tally !== "undefined") { Tally.loadEmbeds(); return; }
+      for (var i = 0; i < tallyForms.length; i++) {
+        if (!tallyForms[i].src) { tallyForms[i].src = tallyForms[i].getAttribute("data-tally-src"); }
+      }
+    };
+    var tallyScript = document.createElement("script");
+    tallyScript.src = "https://tally.so/widgets/embed.js";
+    tallyScript.onload = showForms;
+    tallyScript.onerror = showForms;
+    document.body.appendChild(tallyScript);
+  }
 })();
