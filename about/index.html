@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://tally.so https://www.googletagmanager.com https://snap.licdn.com https://connect.facebook.net; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com https://*.linkedin.com https://www.facebook.com; connect-src 'self' https://tally.so https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com https://*.linkedin.com https://www.facebook.com https://connect.facebook.net; frame-src https://tally.so; object-src 'none'; base-uri 'self'; form-action 'self'">
 <title>About Dale Bell, founder of Every Bottleneck</title>
 <meta name="description" content="Dale Bell finds the one job eating your week, cuts the wasted steps and builds the fix, so those hours go back to customers, or home.">
 <!-- Hidden from search engines until launch. Remove this line on launch day. -->
@@ -25,7 +26,8 @@
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/InterVariable-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=9">
+<link rel="stylesheet" href="/assets/vendor/cc3/banner.css?v=3.3.0">
+<link rel="stylesheet" href="/assets/css/site.css?v=10">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -68,12 +70,15 @@
         <li><a href="/terms/">Terms</a></li>
         <li><a href="/prices/">Prices</a></li>
         <li><a href="/about/">About</a></li>
+        <li><button type="button" class="linklike" data-cc="show-preferencesModal">Cookie settings</button></li>
       </ul>
     </div>
     <p class="legal">Dale Bell, trading as Every Bottleneck. Every Bottleneck designs and builds AI workflow automations for owner-led businesses, one bottleneck at a time. <span class="ph">[PLACEHOLDER: business address]</span>. Contact: <a href="mailto:hello@everybottleneck.com">hello@everybottleneck.com</a>. Not VAT-registered, so prices include no VAT.</p>
   </div>
 </footer>
 <div class="sticky-cta" hidden><a class="btn btn-block" href="/#check">Start my Bottleneck Check</a></div>
+<script src="/assets/vendor/cc3/banner.js?v=3.3.0" defer></script>
+<script src="/assets/js/consent.js?v=1" defer></script>
 <script src="/assets/js/site.js?v=2" defer></script>
 </body>
 </html>

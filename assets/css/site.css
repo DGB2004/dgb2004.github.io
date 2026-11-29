@@ -237,3 +237,25 @@ p { margin: 0 0 16px; max-width: 65ch; }
 .sticky-cta[hidden] { display: none; }
 @media (min-width: 900px) { .sticky-cta { display: none; } }
 @media (max-width: 899px) { body.has-sticky { padding-bottom: 76px; } }
+
+/* Cookie banner (CookieConsent v3), brand colours. Accept and reject share one style (equal weight). */
+#cc-main {
+  --cc-font-family: inherit;
+  --cc-primary-color: var(--navy);
+  --cc-secondary-color: #3B4660;
+  --cc-btn-primary-bg: var(--navy);
+  --cc-btn-primary-color: #FFFFFF;
+  --cc-btn-primary-border-color: var(--navy);
+  --cc-btn-primary-hover-bg: #22325A;
+  --cc-btn-primary-hover-border-color: #22325A;
+  --cc-btn-secondary-bg: #FFFFFF;
+  --cc-btn-secondary-color: var(--navy);
+  --cc-btn-secondary-border-color: var(--navy);
+  --cc-btn-secondary-hover-bg: #F2F4F8;
+  --cc-btn-secondary-hover-border-color: var(--navy);
+  --cc-toggle-on-bg: var(--navy);
+  --cc-btn-border-radius: 8px;
+  --cc-modal-border-radius: 12px;
+}
+#cc-main a { color: var(--navy); }
+.footer-links .linklike { background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
