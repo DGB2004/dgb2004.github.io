@@ -2,7 +2,7 @@
 // Nothing below loads until the visitor accepts that category. A blank ID means that tag never loads.
 (function () {
   var IDS = {
-    ga4: "",       // Google Analytics 4 measurement ID, e.g. "G-XXXXXXXXXX"
+    ga4: "G-EZVYFJ0Q8W", // Google Analytics 4 measurement ID, e.g. "G-XXXXXXXXXX"
     linkedin: "",  // LinkedIn Insight Tag partner ID, e.g. "1234567"
     meta: ""       // Meta Pixel (dataset) ID, e.g. "123456789012345"
   };
