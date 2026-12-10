@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-# Pages carry a noindex tag until launch.
 Sitemap: https://everybottleneck.com/sitemap.xml

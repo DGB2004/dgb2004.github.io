@@ -1,0 +1,18 @@
+# Every Bottleneck
+
+> Every Bottleneck designs and builds AI workflow automations for owner-led businesses with small teams, one bottleneck at a time. It is run by Dale Bell, a sole trader based in the UK. Prices are in pounds, with no VAT added.
+
+Start with a free 15-minute Bottleneck Check: we find the one job worth fixing first, what would fix it, roughly what it costs, and the first step. Setting a fix up is paid work, priced before anything is agreed.
+
+## Pages
+
+- [How it works](https://everybottleneck.com/): the free Bottleneck Check, who it's for and not for, and the questions people ask
+- [Prices](https://everybottleneck.com/prices/): the Bottleneck Check (free), Fix It For Me (£295) and the Bottleneck Map (£750, by application)
+- [Prices in plain text](https://everybottleneck.com/pricing.md): the same prices as a plain Markdown file
+- [About](https://everybottleneck.com/about/): why the business works one job at a time, from Dale Bell
+- [Apply for the Bottleneck Map](https://everybottleneck.com/map-application/): the application, read before any payment
+
+## Policies
+
+- [Terms](https://everybottleneck.com/terms/): what each service includes, the guarantees, and liability
+- [Privacy notice](https://everybottleneck.com/privacy/): what information is held, why, and for how long
