@@ -258,4 +258,4 @@ p { margin: 0 0 16px; max-width: 65ch; }
   --cc-modal-border-radius: 12px;
 }
 #cc-main a { color: var(--navy); }
-.footer-links .linklike { background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.footer-links .linklike { display: inline-block; background: none; border: 0; padding: 6px 0; font: inherit; color: inherit; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
